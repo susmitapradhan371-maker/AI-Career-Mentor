@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | AI Career Mentor</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+🤖 AI Career Mentor
+</div>
+
+<div>
+<a href="index.html" class="login-btn">Home</a>
+<a href="login.html" class="signup-btn">Logout</a>
+</div>
+
+</nav>
+<section class="profile-card">
+
+<div class="profile-left">
+
+<img src="https://i.pravatar.cc/150?img=12">
+
+<div>
+
+<h2>Susmita Pradhan</h2>
+
+<p>B.Tech CSE Student</p>
+
+<p>AI Career Mentor User</p>
+
+</div>
+
+</div>
+
+<div class="profile-right">
+
+<h3>Career Score</h3>
+
+<h1>92%</h1>
+
+</div>
+
+</section>
+<section class="resume-card">
+
+<h2>📈 Skills Progress</h2>
+
+<p>HTML</p>
+<progress value="90" max="100"></progress>
+
+<p>CSS</p>
+<progress value="85" max="100"></progress>
+
+<p>JavaScript</p>
+<progress value="70" max="100"></progress>
+
+<p>AI Basics</p>
+<progress value="60" max="100"></progress>
+
+</section>
+<section class="resume-card">
+
+<h2>🏆 Certificates & Achievements</h2>
+
+<div class="cards">
+
+<div class="card">
+<i class="fa-solid fa-certificate"></i>
+<h3>Web Development</h3>
+<p>Completed HTML, CSS & JavaScript.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-shield-halved"></i>
+<h3>Cyber Security</h3>
+<p>Learning Security Fundamentals.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-brain"></i>
+<h3>Artificial Intelligence</h3>
+<p>Exploring Generative AI & LLMs.</p>
+</div>
+
+</div>
+
+</section>
+<section class="resume-card">
+
+<h2>📞 Contact</h2>
+
+<p>👩‍💻 Developer: <strong>Susmita Pradhan</strong></p>
+
+<p>🎓 B.Tech CSE Student</p>
+
+<p>🤖 Project: AI Career Mentor</p>
+
+<p>🏆 Hackathon Project 2026</p>
+
+</section>
+
+<section>
+
+<h2>Welcome 👋</h2>
+
+<p>Start exploring your AI-powered career journey.</p>
+
+</section>
+
+<section class="stats">
+
+<div class="stat-card">
+<h2>10,000+</h2>
+<p>Students Guided</p>
+</div>
+
+<div class="stat-card">
+<h2>5,000+</h2>
+<p>AI Recommendations</p>
+</div>
+
+<div class="stat-card">
+<h2>30+</h2>
+<p>Career Paths</p>
+</div>
+
+<div class="stat-card">
+<h2>95%</h2>
+<p>Success Rate</p>
+</div>
+
+</section>
+
+</section>
+
+<section>
+
+<section class="resume-card">
+
+<h2>📄 Upload Resume</h2>
+
+<input type="file" id="resume" accept=".pdf">
+
+<button onclick="uploadResume()">
+Upload Resume
+</button>
+
+<p id="uploadStatus"></p>
+
+</section>
+
+</section>
+<section class="chat-section">
+
+<h2>🤖 AI Career Assistant</h2>
+
+<div class="chat-box" id="chatBox">
+
+<div class="bot-message">
+👋 Hello! I'm your AI Career Mentor.
+Ask me anything about careers.
+</div>
+
+</div>
+
+<div class="chat-input">
+
+<input
+type="text"
+id="userInput"
+placeholder="Ask about AI, Cyber Security, Web Development...">
+
+<button onclick="sendMessage()">
+Send
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+function uploadResume(){
+
+const file=document.getElementById("resume").files[0];
+
+if(!file){
+
+alert("Please select your resume.");
+
+return;
+
+}
+
+document.getElementById("uploadStatus").innerHTML=
+"✅ "+file.name+" uploaded successfully.";
+
+}
+
+</script>
+<script src="script.js"></script>
+</body>
+
+</body>
+</html>

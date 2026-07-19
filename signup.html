@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up | AI Career Mentor</title>
+
+<link rel="stylesheet" href="login.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<h1>🚀 AI Career Mentor</h1>
+
+<p>Create your account and start your AI Career Journey.</p>
+
+<img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" width="220">
+
+</div>
+
+<div class="right">
+
+<form id="signupForm">
+
+<h2>Create Account</h2>
+
+<div class="input-box">
+<i class="fa-solid fa-user"></i>
+<input type="text" id="name" placeholder="Full Name" required>
+</div>
+
+<div class="input-box">
+<i class="fa-solid fa-envelope"></i>
+<input type="email" id="email" placeholder="Email Address" required>
+</div>
+
+<div class="input-box">
+<i class="fa-solid fa-lock"></i>
+<input type="password" id="password" placeholder="Password" required>
+</div>
+
+<div class="input-box">
+<i class="fa-solid fa-lock"></i>
+<input type="password" id="confirm" placeholder="Confirm Password" required>
+</div>
+
+<button type="submit">Create Account</button>
+
+<p>
+Already have an account?
+<a href="login.html">Login</a>
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+<script>
+document.getElementById("signupForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+const password=document.getElementById("password").value;
+const confirm=document.getElementById("confirm").value;
+
+if(password!==confirm){
+alert("Passwords do not match!");
+return;
+}
+
+alert("Account Created Successfully!");
+
+window.location.href="login.html";
+
+});
+</script>
+
+</body>
+</html>
